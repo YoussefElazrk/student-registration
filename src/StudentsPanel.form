@@ -14,7 +14,7 @@
         </constraints>
         <properties>
           <font size="22"/>
-          <text value="Welcome, Abdallah"/>
+          <text value="Welcome, Youssef"/>
         </properties>
       </component>
       <component id="dbbd7" class="javax.swing.JLabel">
