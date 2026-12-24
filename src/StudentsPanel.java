@@ -70,7 +70,14 @@ public class StudentsPanel extends JFrame {
             int result = JOptionPane.showConfirmDialog(this, message, "Add New Student", JOptionPane.OK_CANCEL_OPTION);
 
             if (result == JOptionPane.OK_OPTION) {
-                String id = String.valueOf(model.getRowCount() + 1);
+                int maxId = 0;
+                for (int i = 0; i < model.getRowCount(); i++) {
+                    int id = Integer.parseInt(model.getValueAt(i, 0).toString());
+                    if (id > maxId) {
+                        maxId = id;
+                    }
+                }
+                String id = String.valueOf(maxId + 1);
                 model.addRow(new Object[]{id, nameField.getText(), ageField.getText(), emailField.getText(), phoneField.getText()});
             }
         });
