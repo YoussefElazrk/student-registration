@@ -29,10 +29,19 @@ public class StudentsPanel extends JFrame {
 
         DefaultTableModel model = new DefaultTableModel(columnNames, 0);
         studentTable.setModel(model);
-        model.addRow(new Object[]{"1", "Youssef Elazrk", "20", "youssef@gmail.com", "01097300964"});
+        model.addRow(new Object[]{"1", "Youssef Elazrk", "20", "youssefelazrk9@gmail.com", "01097300964"});
         model.addRow(new Object[]{"2", "Salma Ibrahim", "21", "salma@gmail.com", "01123456789"});
         model.addRow(new Object[]{"3", "Omar Adel", "22", "omar@gmail.com", "01234567890"});
         model.addRow(new Object[]{"4", "Mariam Hassan", "19", "mariam@gmail.com", "01555667788"});
+        model.addRow(new Object[]{"5", "Nour Adel", "23", "nour.adel@gmail.com", "01234567890"});
+        model.addRow(new Object[]{"6", "Hassan Mostafa", "21", "hassan.mostafa@gmail.com", "01011223344"});
+        model.addRow(new Object[]{"7", "Aya Khaled", "20", "aya.khaled@gmail.com", "01122334455"});
+        model.addRow(new Object[]{"8", "Karim Fouad", "24", "karim.fouad@gmail.com", "01233445566"});
+        model.addRow(new Object[]{"9", "Salma Tarek", "22", "salma.tarek@gmail.com", "01555667788"});
+        model.addRow(new Object[]{"10", "Omar Sherif", "19", "omar.sherif@gmail.com", "01066778899"});
+        model.addRow(new Object[]{"11", "Menna Ibrahim", "23", "menna.ibrahim@gmail.com", "01177889900"});
+        model.addRow(new Object[]{"12", "Ahmed Samir", "20", "ahmed.samir@gmail.com", "01288990011"});
+
 
         deleteButton.addActionListener(e -> {
             int selectedRow = studentTable.getSelectedRow();
