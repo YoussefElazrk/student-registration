@@ -29,27 +29,10 @@ public class StudentsPanel extends JFrame {
 
         DefaultTableModel model = new DefaultTableModel(columnNames, 0);
         studentTable.setModel(model);
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
-        model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
+        model.addRow(new Object[]{"1", "Youssef Elazrk", "20", "youssef@gmail.com", "01097300964"});
+        model.addRow(new Object[]{"2", "Salma Ibrahim", "21", "salma@gmail.com", "01123456789"});
+        model.addRow(new Object[]{"3", "Omar Adel", "22", "omar@gmail.com", "01234567890"});
+        model.addRow(new Object[]{"4", "Mariam Hassan", "19", "mariam@gmail.com", "01555667788"});
 
         deleteButton.addActionListener(e -> {
             int selectedRow = studentTable.getSelectedRow();
