@@ -11,8 +11,7 @@ A Java Swing desktop application for managing student records.
 
 ## How to run
 1. Open the project in IntelliJ IDEA.
-2. In Settings, open Editor then GUI Designer, and set Generate GUI into to "Java source code on compilation".
-3. Run Main.java.
+2. Run Main.java.
 
 ## Built with
 - Java
