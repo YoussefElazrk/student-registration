@@ -51,6 +51,21 @@ public class StudentsPanel extends JFrame {
         model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
         model.addRow(new Object[]{"1", "Abdallah", "23", "asdad@gmail.com", "12456789"});
 
+        deleteButton.addActionListener(e -> {
+            int selectedRow = studentTable.getSelectedRow();
+
+            if (selectedRow == -1) {
+                JOptionPane.showMessageDialog(this, "Please select a student first.");
+                return;
+            }
+
+            int answer = JOptionPane.showConfirmDialog(this, "Are you sure?", "Delete Student", JOptionPane.YES_NO_OPTION);
+
+            if (answer == JOptionPane.YES_OPTION) {
+                model.removeRow(selectedRow);
+            }
+
+        });
 
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
