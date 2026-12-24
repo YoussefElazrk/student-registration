@@ -83,6 +83,31 @@ public class StudentsPanel extends JFrame {
             }
         });
 
+        editButton.addActionListener(e -> {
+            int selectedRow = studentTable.getSelectedRow();
+
+            if (selectedRow == -1) {
+                JOptionPane.showMessageDialog(this, "Please select a student first.");
+                return;
+            }
+
+            JTextField nameField = new JTextField(model.getValueAt(selectedRow, 1).toString());
+            JTextField ageField = new JTextField(model.getValueAt(selectedRow, 2).toString());
+            JTextField emailField = new JTextField(model.getValueAt(selectedRow, 3).toString());
+            JTextField phoneField = new JTextField(model.getValueAt(selectedRow, 4).toString());
+
+            Object[] message = {"Name:", nameField, "Age:", ageField, "Email:", emailField, "Phone:", phoneField};
+
+            int result = JOptionPane.showConfirmDialog(this, message, "Edit Student", JOptionPane.OK_CANCEL_OPTION);
+
+            if (result == JOptionPane.OK_OPTION) {
+                model.setValueAt(nameField.getText(), selectedRow, 1);
+                model.setValueAt(ageField.getText(), selectedRow, 2);
+                model.setValueAt(emailField.getText(), selectedRow, 3);
+                model.setValueAt(phoneField.getText(), selectedRow, 4);
+            }
+        });
+
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
         setVisible(true);
