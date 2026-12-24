@@ -67,6 +67,22 @@ public class StudentsPanel extends JFrame {
 
         });
 
+        addNewButton.addActionListener(e -> {
+            JTextField nameField = new JTextField();
+            JTextField ageField = new JTextField();
+            JTextField emailField = new JTextField();
+            JTextField phoneField = new JTextField();
+
+            Object[] message = {"Name:", nameField, "Age:", ageField, "Email:", emailField, "Phone:", phoneField};
+
+            int result = JOptionPane.showConfirmDialog(this, message, "Add New Student", JOptionPane.OK_CANCEL_OPTION);
+
+            if (result == JOptionPane.OK_OPTION) {
+                String id = String.valueOf(model.getRowCount() + 1);
+                model.addRow(new Object[]{id, nameField.getText(), ageField.getText(), emailField.getText(), phoneField.getText()});
+            }
+        });
+
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
         setVisible(true);
