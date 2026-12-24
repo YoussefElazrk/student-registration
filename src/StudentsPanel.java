@@ -51,7 +51,8 @@ public class StudentsPanel extends JFrame {
                 return;
             }
 
-            int answer = JOptionPane.showConfirmDialog(this, "Are you sure?", "Delete Student", JOptionPane.YES_NO_OPTION);
+            String name = model.getValueAt(selectedRow, 1).toString();
+            int answer = JOptionPane.showConfirmDialog(this, "Delete " + name + "?", "Delete Student", JOptionPane.YES_NO_OPTION);
 
             if (answer == JOptionPane.YES_OPTION) {
                 model.removeRow(selectedRow);
@@ -70,6 +71,14 @@ public class StudentsPanel extends JFrame {
             int result = JOptionPane.showConfirmDialog(this, message, "Add New Student", JOptionPane.OK_CANCEL_OPTION);
 
             if (result == JOptionPane.OK_OPTION) {
+                String name = nameField.getText().trim();
+                String age = ageField.getText().trim();
+
+                if (name.isEmpty() || age.isEmpty()) {
+                    JOptionPane.showMessageDialog(this, "Name and Age cannot be empty.");
+                    return;
+                }
+
                 int maxId = 0;
                 for (int i = 0; i < model.getRowCount(); i++) {
                     int id = Integer.parseInt(model.getValueAt(i, 0).toString());
@@ -77,8 +86,9 @@ public class StudentsPanel extends JFrame {
                         maxId = id;
                     }
                 }
+
                 String id = String.valueOf(maxId + 1);
-                model.addRow(new Object[]{id, nameField.getText(), ageField.getText(), emailField.getText(), phoneField.getText()});
+                model.addRow(new Object[]{id, name, age, emailField.getText(), phoneField.getText()});
             }
         });
 
